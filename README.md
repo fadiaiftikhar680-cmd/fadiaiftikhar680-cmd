@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1226,55:0E2A4A,100:0E7490&height=210&section=header&text=Fadia%20Iftikhar&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20AI%20Engineer%20%C2%B7%20Multi-Agent%20Systems%20%C2%B7%20RAG%20%26%20NLP&descSize=19&descAlignY=62&descColor=BAE6FD" alt="Fadia Iftikhar" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1226,55:0E2A4A,100:0E7490&height=210&section=header&text=Fadia%20Iftikhar&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20AI%20Engineer%20%C2%B7%20Multi-Agent%20Systems%20%C2%B7%20RAG%20and%20NLP&descSize=19&descAlignY=62&descColor=BAE6FD" alt="Fadia Iftikhar" width="100%" />
   <p><sub>Building end-to-end AI products with Python, FastAPI, LangGraph, TensorFlow &amp; Flutter</sub></p>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Fadia+Iftikhar;Applied+AI+Engineer;Building+ResearchMind+AI;Python+%C2%B7+FastAPI+%C2%B7+Flutter" alt="Typing SVG" />
