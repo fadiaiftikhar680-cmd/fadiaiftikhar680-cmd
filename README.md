@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:38bdf8&height=220&section=header&text=Fadia%20Iftikhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Applied%20AI%20Engineer%20%7C%20Multi-Agent%20Systems%20%7C%20RAG%20and%20NLP&descAlignY=58&descSize=17" alt="Fadia Iftikhar — Applied AI Engineer" width="100%" />
+<img src="assets/banner.png" alt="Fadia Iftikhar — Applied AI Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Fadia+Iftikhar;Applied+AI+Engineer;Building+ResearchMind+AI;Python+%C2%B7+FastAPI+%C2%B7+Flutter" alt="Typing SVG" />
