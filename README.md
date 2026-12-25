@@ -1,133 +1,163 @@
-
 <div align="center">
 
-  <!-- Dynamic Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Fadia+Iftikhar;AI+%26+Machine+Learning+Engineer;Cross-Platform+App+Developer+(Flutter+%26+Python);Building+Intelligent+SaaS+%26+On-Device+AI" alt="Typing SVG" />
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:38bdf8&height=220&section=header&text=Fadia%20Iftikhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Applied%20AI%20Engineer%20%7C%20Multi-Agent%20Systems%20%7C%20RAG%20and%20NLP&descAlignY=58&descSize=17" alt="Fadia Iftikhar — Applied AI Engineer" width="100%" />
 
-  <p align="center">
-    <strong>AI/ML Engineer & App Developer</strong> specializing in cross-platform mobile apps, on-device AI integration, intelligent web platforms, and scalable backend APIs.
-  </p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Fadia+Iftikhar;Applied+AI+Engineer;Building+ResearchMind+AI;Python+%C2%B7+FastAPI+%C2%B7+Flutter" alt="Typing SVG" />
+</a>
 
-  <!-- Social & Contact Badges -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/fadia-iftikhar" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:fadiaiftikhar680@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/fadiaiftikhar680-cmd" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-
-</div>
-
----
-
-### 👩‍💻 About Me
-
-I am **Fadia Iftikhar**, an **AI/ML Engineer and App Developer** pursuing a **BS in Artificial Intelligence** at *The Islamia University of Bahawalpur*. I focus on bridging the gap between **machine learning models and production applications** — engineering cross-platform mobile apps, on-device AI workflows, deterministic verification engines, and data-driven SaaS platforms.
-
-- 📱 **Currently Working As:** App Developer at **Pytensa**, building scalable cross-platform apps and integrating real-time ML models into mobile workflows.
-- 🧠 **Core Expertise:** Machine Learning, Deep Learning, NLP, Computer Vision, Cross-Platform Mobile Development (Flutter & Dart), and Python Backend Engineering (Django, FastAPI, Streamlit).
-- ⚡ **Engineering Philosophy:** *Architect cleanly → Integrate AI thoughtfully → Ship reliably.*
-
----
-
-### 🛠️ Technical Stack & Tools
-
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Mobile & App Development** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![On-Device AI](https://img.shields.io/badge/On--Device_AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white) |
-| **AI, ML & Data Science** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black) ![NLP & LLMs](https://img.shields.io/badge/NLP_%26_LLMs-412991?style=flat-square&logo=openai&logoColor=white) |
-| **Web, Backend & Analytics** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI_3.0-6BA539?style=flat-square&logo=swagger&logoColor=white) |
-| **Databases, DevOps & Tools** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
-
----
-
-### 🚀 Featured Projects
-
-#### 1. 📧 [Email Intelligence Platform — Find. Verify. Enrich.](https://github.com/fadiaiftikhar680-cmd/Email-Intelligence)
-> *An enterprise-grade, evidence-based email discovery, verification, and company intelligence platform built with strict security and zero-dummy-data architecture.*
-
-- **Core Architecture:** Engineered a **13-rule deterministic verification engine** (syntax, DNS, multi-MX failover, 600+ disposable domain filters, role-based detection, and safe SMTP probing) alongside a bounded-depth company & people discovery pipeline.
-- **Scale & Security:** Supports asynchronous bulk processing (up to 10,000 CSV/XLSX rows via Celery & Redis), spreadsheet formula-injection neutralization, SSRF outbound guards, Argon2 hashing, and scoped SHA-256 REST APIs with OpenAPI/Swagger UI.
-- **Tech Stack:** `Python` · `Django` · `PostgreSQL` · `Redis` · `Celery` · `Docker` · `REST API (OpenAPI 3.0)`
-
----
-
-#### 2. 🇵🇰 [E-Commerce Intelligence Dashboard Tool (Pakistan Market)](https://github.com/fadiaiftikhar680-cmd/Ecommerce_Intelligence_Tool)
-> *A smart event, unit-economics, and COD return-risk intelligence SaaS platform tailored for the Pakistani e-commerce ecosystem.*
-
-- **Core Architecture:** Built on a decoupled 3-layer architecture synchronizing lunar **Hijri & seasonal sales spikes** (Ramadan, Eid, 11.11, Wedding Season) with **30–45 day seller demand alerts**, winning product discovery, and unit-economics waterfall analytics.
-- **Risk & AI Engine:** Features a parcel-level **COD Return (RTO) Risk Predictor** across Pakistani cities and couriers (Trax, PostEx, Leopards, TCS), automated WhatsApp confirmation SOPs, inventory runway tracking, and **Gemini AI** merchant insights.
-- **Tech Stack:** `Python` · `Streamlit` · `FastAPI` · `Plotly` · `Pandas` · `Scikit-learn` · `Gemini AI`
-
----
-
-### 💼 Experience
-
-- **App Developer** — *Pytensa* (`Oct 2026 – Present` · Bahawalpur, Pakistan)
-  - Engineering scalable cross-platform mobile applications with Python, REST APIs, and Machine Learning.
-  - Integrating real-time on-device AI models directly into mobile user workflows.
-- **Robotics & Automation Intern** — *CodeAlpha* (`Oct 2026 – Nov 2026` · Remote)
-  - Developed robotic control logic and Python-based workflow automation systems.
-- **AI/ML Business Development Intern** — *Vartex Soft* (`Sep 2026 – Oct 2026` · Bahawalpur, Pakistan)
-  - Identified AI/ML project opportunities and aligned technical capabilities with prospective client needs.
-- **Artificial Intelligence Intern** — *DecodeLabs* (`Jul 2026 – Aug 2026` · Remote)
-  - Built and evaluated supervised/unsupervised ML models and end-to-end AI problem-solving pipelines.
-- **Machine Learning Engineer Apprentice** — *Logixx Grid* (`Apr 2026 – Aug 2026` · Bahawalnagar, Pakistan)
-  - Executed hands-on data preprocessing, feature engineering, model evaluation, and ML deployment workflows.
-
----
-
-### 🎓 Education
-
-- **The Islamia University of Bahawalpur** — *Bachelor of Science in Artificial Intelligence (BSAI)* (`2024 – 2028` · CGPA: **3.54 / 4.00**)
-- **Superior College** — *Intermediate in Computer Science (ICS)* (`2022 – 2024`)
-- **The Pace School** — *Matriculation in Science* (`2020 – 2022`)
-
----
-
-### 📜 Licenses & Certifications
-
-| Certification | Issuing Organization | Date | Credential / Verification |
-| :--- | :--- | :---: | :--- |
-| **Introduction to AI** | Google (Coursera) | Nov 2026 | [`6CRQTSGBZFKX`](https://coursera.org/verify/6CRQTSGBZFKX) |
-| **AI Fundamentals** | Google (Coursera) | Nov 2026 | [`37CX0X2SAJNM`](https://coursera.org/verify/37CX0X2SAJNM) |
-| **Robotics & Automation Internship** | CodeAlpha | Nov 2026 | `CA/DF1/314431` |
-| **Artificial Intelligence Internship** | DecodeLabs | Aug 2026 | `A1087042` |
-| **Flutter for Beginners: Mobile Apps** | Udemy | Aug 2026 | [`UC-c42f8b12...`](https://ude.my/UC-c42f8b12-f354-4af3-ab0d-abc88b12ab6e) |
-| **Python Programming Mastery** | Udemy | May 2026 | [`UC-f79ee05d...`](https://ude.my/UC-f79ee05d-7dca-48bd-a36f-6276f565acde) |
-| **Dart Mastery: From Zero to Hero** | Udemy | Apr 2026 | [`UC-74298619...`](https://ude.my/UC-74298619-366e-4b98-93c9-2363b29e4899) |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=fadiaiftikhar680-cmd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiaiftikhar680-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fadiaiftikhar680-cmd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### 🤝 Connect With Me
-
-<p align="center">
-  Open to remote engineering roles, AI/App development collaborations, and innovative product builds.
+<p>
+  <a href="https://www.linkedin.com/in/fadia-iftikhar"><img src="https://img.shields.io/badge/LinkedIn-FADIA%20IFTIKHAR-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/fadiaiftikhar1094"><img src="https://img.shields.io/badge/Kaggle-FADIAIFTIKHAR1094-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://github.com/fadiaiftikhar680-cmd"><img src="https://img.shields.io/badge/GitHub-FADIAIFTIKHAR680--CMD-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:fadiaiftikhar680@gmail.com"><img src="https://img.shields.io/badge/Email-CONTACT%20ME-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fadia-iftikhar"><strong>LinkedIn</strong></a> •
-  <a href="mailto:fadiaiftikhar680@gmail.com"><strong>fadiaiftikhar680@gmail.com</strong></a> •
-  <a href="https://github.com/fadiaiftikhar680-cmd"><strong>GitHub</strong></a>
+<p>
+  <code>Multi-Agent Systems</code> · <code>RAG &amp; NLP</code> · <code>Machine Learning</code> · <code>Document Intelligence</code> · <code>Full-Stack AI</code>
 </p>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I am an **Applied AI Engineer** focused on building AI products that go beyond notebooks.
+My work pairs model development and careful evaluation with clean interfaces, REST APIs
+and verification, so what I ship is something people can open, use, and trust.
+
+I am studying for a BS in Artificial Intelligence at The Islamia University of Bahawalpur
+and working as an App Developer at **Pytensa**, where I build cross-platform apps and
+connect them to ML models and backend services.
+
+- 🔭 Currently building **ResearchMind AI**, a multi-agent research and document-intelligence platform
+- 🌱 Focused on **LangGraph agents, RAG pipelines, NLP and applied machine learning**
+- 💬 Ask me about **Python, FastAPI, Flutter, TensorFlow and document intelligence**
+- 📫 Reach me at **fadiaiftikhar680@gmail.com**
+
+> "A model is only useful when someone can open it, use it, and trust the answer."
+
+---
+
+## 🛠️ Technical Stack & Tools
+
+<div align="center">
+
+**Languages & Data**
+
+<img src="https://skillicons.dev/icons?i=python,dart,js,html,css,postgres&theme=dark" alt="Languages and data" />
+
+`Pandas` · `NumPy` · `SQL` · `Matplotlib` · `Plotly`
+
+<br/>
+
+**AI, ML & NLP**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark" alt="AI and ML" />
+
+`LangGraph` · `RAG` · `ChromaDB` · `NLP` · `Keras` · `Embeddings`
+
+<br/>
+
+**Apps, APIs & Tooling**
+
+<img src="https://skillicons.dev/icons?i=flutter,fastapi,django,redis,docker,git,github,vscode&theme=dark" alt="Apps APIs and tooling" />
+
+`Streamlit` · `Celery` · `OpenAPI` · `Jupyter` · `REST APIs`
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fadiaiftikhar680-cmd/researchmind-ai/main/docs/images/dashboard.png" alt="ResearchMind AI dashboard" width="90%" />
+</div>
+
+### [ResearchMind AI — Multi-Agent Research Platform](https://github.com/fadiaiftikhar680-cmd/researchmind-ai)
+
+Multi-agent research platform with document intelligence, RAG chat with page-level
+citations, paper comparison, gap finder, knowledge graph and PDF/DOCX report export.
+Evaluated on 20 PDFs and 42 questions with `97.62%` Recall@5.
+
+`FastAPI` `LangGraph` `ChromaDB` `React` `PostgreSQL`
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [Email Intelligence Platform](https://github.com/fadiaiftikhar680-cmd/Email-Intelligence) | Email discovery and verification with a 13-rule deterministic engine, bulk CSV/XLSX processing, company intelligence and a scoped REST API | `Django` `PostgreSQL` `Redis` `Celery` |
+| [E-Commerce Intelligence Dashboard](https://github.com/fadiaiftikhar680-cmd/Ecommerce_Intelligence_Tool) | Seasonal demand alerts for Pakistani sellers (Ramadan, Eid, 11.11), winning-product discovery, margin protection and COD return-risk prediction | `Streamlit` `FastAPI` `Plotly` |
+| [Loan Risk Prediction System](https://github.com/fadiaiftikhar680-cmd/Loan-Risk-Prediction-System) | ANN credit-risk predictor with single and batch prediction APIs and a Streamlit interface for checking loan default risk | `TensorFlow` `Keras` `FastAPI` `Streamlit` |
+| [ViaNova-AI](https://github.com/fadiaiftikhar680-cmd/ViaNova-AI) | Road-safety AI with a trained Keras model, FastAPI backend and mobile app | `TensorFlow` `FastAPI` `Flutter` |
+| [Sentiment Classifier — LSTM, GRU, RNN](https://github.com/fadiaiftikhar680-cmd/sentiment-classifier-lstm-gru-rnn) | Sentiment classification comparing LSTM, GRU and RNN architectures with a deployable web app | `TensorFlow` `Keras` `NLP` |
+| [Customer Churn Prediction](https://github.com/fadiaiftikhar680-cmd/customer-churn-prediction) | Churn prediction service with trained models and a Python web backend | `scikit-learn` `Python` |
+
+---
+
+## 💼 Experience
+
+### App Developer · Pytensa
+
+- Building cross-platform mobile applications with Flutter, Python backends and integrated ML models.
+- Connecting apps to APIs and ML services, from API design to the user interface.
+
+### Robotics & Automation Intern · CodeAlpha
+
+- Python automation workflows and robotic control logic.
+- Research report, robotic arm simulation and automation system-design deliverables.
+
+### AI/ML Business Development Intern · Vartex Soft
+
+- Identified AI/ML project opportunities and matched technical capabilities to client needs.
+
+### Artificial Intelligence Intern · DecodeLabs
+
+- Supervised and unsupervised ML models, from data preparation to evaluation.
+
+### Machine Learning Engineer Apprentice · Logixx Grid
+
+- Data preprocessing, feature engineering, model evaluation and deployment workflows.
+
+---
+
+## 🎓 Education
+
+### BS in Artificial Intelligence · The Islamia University of Bahawalpur
+
+- Core focus across Machine Learning, Deep Learning, NLP, Computer Vision and Data Science.
+- Coursework and projects in model development, evaluation and applied AI systems.
+
+---
+
+## 📜 Licenses & Certifications
+
+- **Google** — Introduction to AI · AI Fundamentals (Coursera, 2026)
+- **CodeAlpha** — Robotics & Automation Internship (2026)
+- **DecodeLabs** — Artificial Intelligence Internship (2026)
+- **Udemy** — Flutter · Python · Dart (2026)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=fadiaiftikhar680-cmd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiaiftikhar680-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=fadiaiftikhar680-cmd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+<div align="center">
+
+Open to remote AI/App development roles, internships and technical collaborations.
+
+[LinkedIn](https://www.linkedin.com/in/fadia-iftikhar) ·
+[Kaggle](https://www.kaggle.com/fadiaiftikhar1094) ·
+[fadiaiftikhar680@gmail.com](mailto:fadiaiftikhar680@gmail.com)
+
+</div>
