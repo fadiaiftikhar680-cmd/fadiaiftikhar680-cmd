@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Fadia Iftikhar — Applied AI Engineer" width="100%" />
+<img src="assets/banner-professional.png" alt="Fadia Iftikhar — Applied AI Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Fadia+Iftikhar;Applied+AI+Engineer;Building+ResearchMind+AI;Python+%C2%B7+FastAPI+%C2%B7+Flutter" alt="Typing SVG" />
