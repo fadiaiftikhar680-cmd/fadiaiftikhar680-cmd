@@ -142,8 +142,12 @@ Evaluated on 20 PDFs and 42 questions with `97.62%` Recall@5.
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=fadiaiftikhar680-cmd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiaiftikhar680-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fadiaiftikhar680-cmd&theme=tokyonight" alt="GitHub profile details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fadiaiftikhar680-cmd&theme=tokyonight" alt="Repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fadiaiftikhar680-cmd&theme=tokyonight" alt="Most commit language" />
 </div>
 
 <div align="center">
